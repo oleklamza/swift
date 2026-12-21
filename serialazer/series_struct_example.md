@@ -7,7 +7,7 @@ episodesPerSeason: [8, 10, 10, 10, 8, 7]
 avgEpisodeDurationMin: 30
 ```
 
-Struktura `SeriesStats` (etap 1.):
+Struktura `SeriesStats`:
 ```yaml
 title: Silicon Valley
 yearsOnAir: 6
